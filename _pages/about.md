@@ -29,9 +29,9 @@ News
 Publication
 ======
 
-* [Rethinking Provenance Completeness with a Learning-Based Linux Scheduler](/files/venus_arxiv.pdf)  
+* [Rethinking Provenance Completeness with a Learning-Based Linux Scheduler](https://arxiv.org/abs/2510.08479)  
 **Jinsong Mao**, Benjamin E. Ujcich, Shiqing Ma  
-Arxiv [[pdf](https://arxiv.org/abs/2510.08479)]
+Arxiv [[pdf](/files/venus_arxiv.pdf)]
 
 * [Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness](/files/merlin.pdf)  
 **Jinsong Mao**, Hailun Ding, Juan Zhai, Shiqing Ma  
