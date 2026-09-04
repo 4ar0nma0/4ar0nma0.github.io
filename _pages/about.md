@@ -17,7 +17,7 @@ I'm most interested in <b>systems</b>. More specifically, I am interested in:
 
 Contact:  jinsongmao[replace with @]umass[replace with .]edu
 
-Collaborations are welcome.
+Collaborations are welcome. I'm currently on job market. Feel free to send me an email.
 
 News
 ======
