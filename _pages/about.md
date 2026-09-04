@@ -21,6 +21,7 @@ Collaborations are welcome.
 
 News
 ======
+* [2026-08] Our paper is accepted by EuroSys 2027.
 * [2025-10] One paper is available on Arxiv.
 * [2025-05] Qualification passed with distinction.
 * [2024-03] Our paper is accepted by ASPLOS 2024.
@@ -29,9 +30,10 @@ News
 Publication
 ======
 
-* [Rethinking Provenance Completeness with a Learning-Based Linux Scheduler](https://arxiv.org/abs/2510.08479)  
+* [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://arxiv.org/abs/2510.08479)  
 **Jinsong Mao**, Benjamin E. Ujcich, Shiqing Ma  
-Arxiv [[pdf](/files/venus_arxiv.pdf)]
+European Conference on Computer Systems, 2027 (**EuroSys 2027**)
+[code available soon] [[Arxiv version](/files/venus_arxiv.pdf)]
 
 * [Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness](/files/merlin.pdf)  
 **Jinsong Mao**, Hailun Ding, Juan Zhai, Shiqing Ma  
