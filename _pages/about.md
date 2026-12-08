@@ -30,15 +30,15 @@ News
 Publication
 ======
 
-* [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://arxiv.org/abs/2510.08479)  
+* [No Provenance Left Behind: Revisiting Reference Monitor Guarantees with Learned Kernel Scheduling](https://doi.org/10.1145/3842654.3848541)  
 **Jinsong Mao**, Benjamin E. Ujcich, Shiqing Ma  
 European Conference on Computer Systems, 2027 (**EuroSys 2027**)
-[code available soon] [[Arxiv version](/files/venus_arxiv.pdf)]
+[code available soon] [[Arxiv version](https://arxiv.org/pdf/2510.08479)]
 
-* [Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness](/files/merlin.pdf)  
+* [Merlin: Multi-tier Optimization of eBPF Code for Performance and Compactness](https://dl.acm.org/doi/abs/10.1145/3620666.3651387)
 **Jinsong Mao**, Hailun Ding, Juan Zhai, Shiqing Ma  
 Architectural Support for Programming Languages and Operating Systems, 2024 (**ASPLOS 2024**)
-[[code](https://github.com/4ar0nma0/Merlin)][[pdf](https://dl.acm.org/doi/abs/10.1145/3620666.3651387)]
+[[code](https://github.com/4ar0nma0/Merlin)][[pdf](/files/merlin.pdf)]
 
 Teaching
 ======
